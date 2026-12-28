@@ -1,5 +1,5 @@
 
-const CACHE = "focus-mode-v7";
+const CACHE = "focus-mode-v8";
 
 self.addEventListener("install", event => {
   self.skipWaiting();
